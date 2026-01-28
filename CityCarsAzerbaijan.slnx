@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="CityCarsAzerbaijan.Application/CityCarsAzerbaijan.Application.csproj" />
+  <Project Path="CityCarsAzerbaijan.Domain/CityCarsAzerbaijan.Domain.csproj" />
+  <Project Path="CityCarsAzerbaijan.Persistence/CityCarsAzerbaijan.Persistence.csproj" />
+</Solution>

@@ -1,0 +1,1626 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Backend\\CityCarsAzerbaijan\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\ibrandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\ibrandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\unitofwork\\unitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\brandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\brandrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\reservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\carrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\reviewconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\reviewconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\paymentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\reservationconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\agentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\agentconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\customerconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\carimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\carimageconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\carconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\categoryconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\brandconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\brandconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\identity\\userroleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\identity\\userroleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\identity\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\identity\\userconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\configurations\\identity\\roleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\configurations\\identity\\roleconfiguration.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\context\\citycarsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\context\\citycarsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\reviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\paymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\agentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\agentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\customerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.persistence\\seeds\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BB6B1329-4DE0-476F-9AEC-F1963D23DAFD}|CityCarsAzerbaijan.Persistence\\CityCarsAzerbaijan.Persistence.csproj|solutionrelative:citycarsazerbaijan.persistence\\seeds\\dataseeder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\helpers\\passwordhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\validators\\auth\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\validators\\auth\\loginvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\validators\\auth\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\validators\\auth\\registervalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\car\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\car\\createcardto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\car\\cardetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\car\\cardetaildto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\car\\carlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\car\\carlistdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\auth\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\auth\\userdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\auth\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\auth\\tokendto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\auth\\registerdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\auth\\logindto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\common\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\common\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\dtos\\common\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\dtos\\common\\responsedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\ireservationrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\icarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\icarrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\helpers\\paginationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\helpers\\paginationhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\citycarsazerbaijan.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\citycarsazerbaijan.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\exceptions\\businessexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\exceptions\\unauthorizedexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\validators\\reservation\\createreservationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\validators\\reservation\\createreservationvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\validators\\car\\updatecarvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\validators\\car\\updatecarvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\validators\\car\\createcarvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\validators\\car\\createcarvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\mappings\\mappingprofile.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\dashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\paymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\reservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\carservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\idashboardservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\ifileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\ifileuploadservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\iemailservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\ipaymentservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\ireservationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\icarservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\services\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\ireviewrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\ipaymentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\iagentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\iagentrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\icustomerrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.application\\interfaces\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4BBDDBF2-E508-4E09-9AE3-4389778DBF25}|CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj|solutionrelative:citycarsazerbaijan.application\\interfaces\\repositories\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\valueobjects\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\car.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\review.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\agent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\carimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\carimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\brand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\identity\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\identity\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\identity\\userrole.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\identity\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\identity\\role.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\paymentmethod.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\paymentstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\reservationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\reservationstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\fueltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\fueltype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\transmissiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\transmissiontype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\carstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\enums\\userroles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\common\\baseauditableentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|c:\\backend\\citycarsazerbaijan\\citycarsazerbaijan.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C55BDADA-AAEE-412C-B959-FA58094CF2D7}|CityCarsAzerbaijan.Domain\\CityCarsAzerbaijan.Domain.csproj|solutionrelative:citycarsazerbaijan.domain\\entities\\common\\baseentity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 8,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwCgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:47.667Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ReservationRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\ReservationRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\ReservationRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\ReservationRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\ReservationRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:03.565Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BrandRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\BrandRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\BrandRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\BrandRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\BrandRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:37:39.908Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UnitOfWork.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\UnitOfWork\\UnitOfWork.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\UnitOfWork\\UnitOfWork.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\UnitOfWork\\UnitOfWork.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAkwA0AAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:34:07.669Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwAwAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:04:01.197Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\ITokenService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:02:25.523Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IBrandRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IBrandRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IBrandRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IBrandRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IBrandRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:00:12.09Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "CarRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CarRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\CarRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CarRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\CarRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAG8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:37:24.966Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\GenericRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\GenericRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\GenericRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAIwFYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:37:14.817Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ReviewConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\ReviewConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\ReviewConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\ReviewConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\ReviewConfiguration.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwC8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:37:01.436Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PaymentConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\PaymentConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\PaymentConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\PaymentConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\PaymentConfiguration.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwCsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:36:53.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ReservationConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\ReservationConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\ReservationConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\ReservationConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\ReservationConfiguration.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAYwEkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:36:19.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AgentConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\AgentConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\AgentConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\AgentConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\AgentConfiguration.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAYwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:36:43.133Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "CustomerConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\CustomerConfiguration.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAwBMAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:36:31.398Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CarImageConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CarImageConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\CarImageConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CarImageConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\CarImageConfiguration.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwB4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:35:55.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CarConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CarConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\CarConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CarConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\CarConfiguration.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAYwDsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:35:28.237Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\CategoryConfiguration.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:35:46.155Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "BrandConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\BrandConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\BrandConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\BrandConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\BrandConfiguration.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:35:37.188Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "UserRoleConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserRoleConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserRoleConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserRoleConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserRoleConfiguration.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAQwCMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:35:10.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "UserConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\UserConfiguration.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAAwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:34:45.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "RoleConfiguration.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\RoleConfiguration.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\RoleConfiguration.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\RoleConfiguration.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Configurations\\Identity\\RoleConfiguration.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAYwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:34:53.8Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CityCarsDbContext.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Context\\CityCarsDbContext.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Context\\CityCarsDbContext.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Context\\CityCarsDbContext.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Context\\CityCarsDbContext.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAQwAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:34:23.555Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "ReviewRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\ReviewRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\ReviewRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\ReviewRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\ReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:39.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PaymentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\PaymentRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\PaymentRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\PaymentRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\PaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:31.818Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AgentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\AgentRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\AgentRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\AgentRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\AgentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:20.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CustomerRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CustomerRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\CustomerRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CustomerRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\CustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:38:12.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:37:50.993Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "DataSeeder.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Seeds\\DataSeeder.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Persistence\\Seeds\\DataSeeder.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Persistence\\Seeds\\DataSeeder.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Persistence\\Seeds\\DataSeeder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:33:40.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "CreateCarDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CreateCarDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA/wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:22:36.49Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "CarDetailDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CarDetailDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:21:49.557Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "CarListDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CarListDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CarListDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Car\\CarListDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Car\\CarListDto.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAA4wBoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:21:25.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "UserDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\UserDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\UserDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\UserDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\UserDto.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:20:58.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "RegisterValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Validators\\Auth\\RegisterValidator.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:07:47.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "LoginValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Auth\\LoginValidator.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Validators\\Auth\\LoginValidator.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Auth\\LoginValidator.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Validators\\Auth\\LoginValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:07:34.78Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "PasswordHelper.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Helpers\\PasswordHelper.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Helpers\\PasswordHelper.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Helpers\\PasswordHelper.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Helpers\\PasswordHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:10:20.033Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "TokenDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\TokenDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\TokenDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\TokenDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\TokenDto.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:20:22.509Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "RegisterDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\RegisterDto.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAgwBUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:19:55.664Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "LoginDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Auth\\LoginDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Auth\\LoginDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:19:24.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "PagedResultDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Common\\PagedResultDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Common\\PagedResultDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Common\\PagedResultDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Common\\PagedResultDto.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:18:57.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "ResponseDto.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Common\\ResponseDto.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\DTOs\\Common\\ResponseDto.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\DTOs\\Common\\ResponseDto.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\DTOs\\Common\\ResponseDto.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwAsAAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:18:15.831Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IGenericRepository.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAQwBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:59:34.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ICarRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICarRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICarRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICarRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICarRepository.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:59:54.182Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "IReservationRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReservationRepository.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:00:46.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IUserRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:01:51.771Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "PaginationHelper.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Helpers\\PaginationHelper.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Helpers\\PaginationHelper.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Helpers\\PaginationHelper.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Helpers\\PaginationHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:10:27.183Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CityCarsAzerbaijan.Application",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\CityCarsAzerbaijan.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-01-28T13:10:03.363Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "BusinessException.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\BusinessException.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Exceptions\\BusinessException.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\BusinessException.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Exceptions\\BusinessException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:09:58.271Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "UnauthorizedException.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Exceptions\\UnauthorizedException.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\UnauthorizedException.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Exceptions\\UnauthorizedException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:09:51.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Exceptions\\ValidationException.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:09:37.267Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:09:28.503Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "CreateReservationValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Reservation\\CreateReservationValidator.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Validators\\Reservation\\CreateReservationValidator.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Reservation\\CreateReservationValidator.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Validators\\Reservation\\CreateReservationValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:09:03.427Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "UpdateCarValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Car\\UpdateCarValidator.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Validators\\Car\\UpdateCarValidator.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Car\\UpdateCarValidator.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Validators\\Car\\UpdateCarValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:08:29.332Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "CreateCarValidator.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Car\\CreateCarValidator.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Validators\\Car\\CreateCarValidator.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Validators\\Car\\CreateCarValidator.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Validators\\Car\\CreateCarValidator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:08:14.881Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "MappingProfile.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Mappings\\MappingProfile.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Mappings\\MappingProfile.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Mappings\\MappingProfile.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Mappings\\MappingProfile.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:07:01.513Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "DashboardService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\DashboardService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\DashboardService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\DashboardService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\DashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:06:32.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "PaymentService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\PaymentService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\PaymentService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\PaymentService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\PaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:06:15.73Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ReservationService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\ReservationService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\ReservationService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\ReservationService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\ReservationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:06:04.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "CarService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\CarService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\CarService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\CarService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\CarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:05:49.957Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\TokenService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\TokenService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:05:41.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Services\\AuthService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:05:30.122Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IDashboardService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IDashboardService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IDashboardService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IDashboardService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IDashboardService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:03:43.037Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "IFileUploadService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IFileUploadService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IFileUploadService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IFileUploadService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IFileUploadService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:03:30.045Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "IEmailService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IEmailService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IEmailService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:03:16.878Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IPaymentService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IPaymentService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:03:06.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 64,
+              "Title": "IReservationService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IReservationService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IReservationService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IReservationService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IReservationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:02:47.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 65,
+              "Title": "ICarService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\ICarService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\ICarService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\ICarService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\ICarService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:02:34.465Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 66,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Services\\IAuthService.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Services\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:02:15.927Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 67,
+              "Title": "IReviewRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReviewRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReviewRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReviewRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IReviewRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:01:40.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 68,
+              "Title": "IPaymentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IPaymentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:01:27.931Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 69,
+              "Title": "IAgentRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IAgentRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IAgentRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IAgentRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\IAgentRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:01:15.928Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 70,
+              "Title": "ICustomerRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICustomerRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:01:04.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 71,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Application\\Interfaces\\Repositories\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T13:00:27.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 78,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Customer.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Customer.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Customer.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Customer.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:34.901Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 80,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Category.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Category.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Category.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:05.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 73,
+              "Title": "Car.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Car.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Car.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Car.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Car.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAD4vyYAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:52.132Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 79,
+              "Title": "CarImage.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\CarImage.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\CarImage.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\CarImage.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\CarImage.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:50.705Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 77,
+              "Title": "Agent.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Agent.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Agent.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Agent.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Agent.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAYwBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:42.724Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 76,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Reservation.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Reservation.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Reservation.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Reservation.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAA3wCkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:13.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 75,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Payment.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Payment.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Payment.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Payment.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAA5wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:21.073Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 74,
+              "Title": "Review.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Review.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Review.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Review.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Review.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAywBwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:29:27.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 72,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\ValueObjects\\Address.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\ValueObjects\\Address.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\ValueObjects\\Address.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\ValueObjects\\Address.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA8wBoAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:32:05.006Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 81,
+              "Title": "Brand.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Brand.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Brand.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Brand.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Brand.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:57.942Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 82,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\User.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\User.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\User.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\User.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAgwBgAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:30.077Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 83,
+              "Title": "UserRole.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\UserRole.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\UserRole.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\UserRole.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\UserRole.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwBQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:43.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 84,
+              "Title": "Role.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\Role.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\Role.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Identity\\Role.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Identity\\Role.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:35.869Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 85,
+              "Title": "PaymentMethod.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\PaymentMethod.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\PaymentMethod.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\PaymentMethod.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\PaymentMethod.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:31:43.137Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 86,
+              "Title": "PaymentStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\PaymentStatus.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\PaymentStatus.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\PaymentStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:31:32.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 87,
+              "Title": "ReservationStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\ReservationStatus.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\ReservationStatus.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\ReservationStatus.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\ReservationStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:31:23.596Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 88,
+              "Title": "FuelType.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\FuelType.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\FuelType.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\FuelType.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\FuelType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:31:12.123Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 89,
+              "Title": "TransmissionType.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\TransmissionType.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\TransmissionType.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\TransmissionType.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\TransmissionType.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:31:00.414Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 90,
+              "Title": "CarStatus.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\CarStatus.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\CarStatus.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\CarStatus.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\CarStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:30:45.248Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 91,
+              "Title": "UserRoles.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\UserRoles.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Enums\\UserRoles.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Enums\\UserRoles.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Enums\\UserRoles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:30:25.825Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 92,
+              "Title": "BaseAuditableEntity.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseAuditableEntity.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseAuditableEntity.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseAuditableEntity.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseAuditableEntity.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:13.71Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 93,
+              "Title": "BaseEntity.cs",
+              "DocumentMoniker": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeDocumentMoniker": "CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ToolTip": "C:\\Backend\\CityCarsAzerbaijan\\CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseEntity.cs",
+              "RelativeToolTip": "CityCarsAzerbaijan.Domain\\Entities\\Common\\BaseEntity.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T12:28:00.135Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
